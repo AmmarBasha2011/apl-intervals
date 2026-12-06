@@ -1,0 +1,20 @@
+{
+  "name": "intervals",
+  "package": "intervals",
+  "version": "1.0.0",
+  "title": "مكتبة intervals — مكتبة intervals للغة APL للغة APL",
+  "description": "مكتبة intervals للغة APL. كلمات عربية للغة APL تلف حزمة intervals.",
+  "entry": "intervals_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "intervals"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "intervals"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-intervals"
+}
