@@ -3,7 +3,7 @@
  "package": "intervals",
  "version": "1.0.0",
  "title": "مكتبة intervals للغة APL",
- "description": "مكتبة intervals للغة APL. كلمات عربية للغة APL تلف حزمة intervals.",
+ "description": "التعامل مع الفترات والأمداد بأسماء عربية: تحليل المتسلسلات والقيم المفردة.",
  "entry": "intervals_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
